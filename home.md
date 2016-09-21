@@ -12,7 +12,7 @@ Ted A Laurence & Brett A Chromy
 Efficient maximum likelihood estimator fitting of histograms
 Nature Methods 7,	338–339	(1 May 2010) | doi:10.1038/nmeth0510-338
 
-The result of a FLIM analysis could look like this:
+The result of a FLIM analysis could look like the following picture, taken from <a href=/uploads/37cc3c23f1b3fb213f59501f19b71932/DA_matthias_reis.pdf>my diploma thesis</a>, showing the cyanobacterium <a href=http://archaea.ucsc.edu/cgi-bin/hgGateway?db=therElon>*Thermosynechococcus elongatus*</a>:
 ![flim](/uploads/53547caed80b89a7f356a1dd5e5ed3ec/flim.png)
 Images depicting the intensity and lifetime changes before (t < 0 s) and after
 (t > 0 s) photobleaching. The image series a-c) show the normalized amplitudes of a
@@ -21,4 +21,4 @@ components are indicated on top of each image. d) shows the average lifetime \su
 e) is a fluorescence intensity only picture. The ROIs used for global analysis are shown
 in f).
 
-Further information can be found in my diploma thesis [DA_matthias_reis.pdf](/uploads/37cc3c23f1b3fb213f59501f19b71932/DA_matthias_reis.pdf)
+Further information can be found in my diploma thesis: [DA_matthias_reis.pdf](/uploads/37cc3c23f1b3fb213f59501f19b71932/DA_matthias_reis.pdf)
