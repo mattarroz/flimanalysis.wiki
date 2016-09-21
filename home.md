@@ -22,3 +22,11 @@ e) is a fluorescence intensity only picture. The ROIs used for global analysis a
 in f).
 
 Further information can be found in my diploma thesis: [DA_matthias_reis.pdf](/uploads/37cc3c23f1b3fb213f59501f19b71932/DA_matthias_reis.pdf)
+
+Details of the setup are published in the following paper:
+
+Vitali, M., Reis, M., Friedrich, T., & Eckert, H. J. (2010, June).
+
+A wide-field multi-parameter FLIM and FRAP setup to investigate the fluorescence emission of individual living cyanobacteria.
+
+In Laser Applications in Life Sciences 2010 (pp. 737610-737610). International Society for Optics and Photonics.
