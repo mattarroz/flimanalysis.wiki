@@ -1,1 +1,32 @@
-Welcome to the flimanalysis wiki!
+This is a tool to analyze Fluorescence Lifetime Imaging Microscopy (FLIM) data.
+See https://en.wikipedia.org/wiki/Fluorescence-lifetime_imaging_microscopy for
+an introduction on the technique.
+
+It supports Quadrant-Anode (QA) data, recorded using Europhoton's detector,
+as well as PicoQuant's pt3 format. ASCII data can be read as well.
+
+The fitting of the fluorescence lifetime is done using Poissonian Maximum-
+Likelihood-Estimation (MLE) according to:
+
+Ted A Laurence & Brett A Chromy
+Efficient maximum likelihood estimator fitting of histograms
+Nature Methods 7,	338–339	(1 May 2010) | doi:10.1038/nmeth0510-338
+
+The result of a FLIM analysis could look like the following picture, taken from <a href=/uploads/37cc3c23f1b3fb213f59501f19b71932/DA_matthias_reis.pdf>my diploma thesis</a>, showing the cyanobacterium <a href=http://archaea.ucsc.edu/cgi-bin/hgGateway?db=therElon>*Thermosynechococcus elongatus*</a>:
+![flim](/uploads/53547caed80b89a7f356a1dd5e5ed3ec/flim.png)
+Images depicting the intensity and lifetime changes before (t < 0 s) and after
+(t > 0 s) photobleaching. The image series a-c) show the normalized amplitudes of a
+fit to the data based on a model of three exponentials. The lifetimes of the respective
+components are indicated on top of each image. d) shows the average lifetime \sum_j α_j τ_j .
+e) is a fluorescence intensity only picture. The ROIs used for global analysis are shown
+in f).
+
+Further information can be found in my diploma thesis: [DA_matthias_reis.pdf](/uploads/37cc3c23f1b3fb213f59501f19b71932/DA_matthias_reis.pdf)
+
+Details of the setup are published in the following paper:
+
+Vitali, M., Reis, M., Friedrich, T., & Eckert, H. J. (2010, June).
+
+A wide-field multi-parameter FLIM and FRAP setup to investigate the fluorescence emission of individual living cyanobacteria.
+
+In Laser Applications in Life Sciences 2010 (pp. 737610-737610). International Society for Optics and Photonics.
