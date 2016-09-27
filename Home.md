@@ -14,6 +14,7 @@ Nature Methods 7,	338–339	(1 May 2010) | doi:10.1038/nmeth0510-338
 
 The result of a FLIM analysis could look like the following picture, taken from <a href=https://github.com/mattarroz/flimanalysis/wiki/DA_matthias_reis.pdf>my diploma thesis</a>, showing the cyanobacterium <a href=http://archaea.ucsc.edu/cgi-bin/hgGateway?db=therElon>*Thermosynechococcus elongatus*</a>:
 ![flim](https://github.com/mattarroz/flimanalysis/wiki/flim.png)
+
 Images depicting the intensity and lifetime changes before (t < 0 s) and after
 (t > 0 s) photobleaching. The image series a-c) show the normalized amplitudes of a
 fit to the data based on a model of three exponentials. The lifetimes of the respective
