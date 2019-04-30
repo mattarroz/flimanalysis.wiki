@@ -8,9 +8,9 @@ as well as PicoQuant's pt3 format. ASCII data can be read as well.
 The fitting of the fluorescence lifetime is done using Poissonian Maximum-
 Likelihood-Estimation (MLE) according to:
 
-Ted A Laurence & Brett A Chromy
+<a href=https://doi.org/10.1038/nmeth0510-338>Ted A Laurence & Brett A Chromy:
 Efficient maximum likelihood estimator fitting of histograms
-Nature Methods 7,	338–339	(1 May 2010) | doi:10.1038/nmeth0510-338
+Nature Methods 7, 338–339	(1 May 2010)</a>
 
 The result of a FLIM analysis could look like the following picture, taken from <a href=https://github.com/mattarroz/flimanalysis/wiki/DA_matthias_reis.pdf>my diploma thesis</a>, showing the cyanobacterium <a href="http://archaea.ucsc.edu/cgi-bin/hgGateway?db=therElon"> *Thermosynechococcus elongatus* </a>:
 <br>
@@ -23,14 +23,11 @@ components are indicated on top of each image. d) shows the average lifetime ![f
 e) is a fluorescence intensity only picture. The ROIs used for global analysis are shown
 in f).
 
-Further information can be found in my diploma thesis: [DA_matthias_reis.pdf](https://github.com/mattarroz/flimanalysis/wiki/DA_matthias_reis.pdf)
+Further information can be found in <a href=https://github.com/mattarroz/flimanalysis/wiki/DA_matthias_reis.pdf>my diploma thesis</a>.
 
 Details of the setup are published in the following paper:
 
-Vitali, M., Reis, M., Friedrich, T., & Eckert, H. J. (2010, June).
-
-A wide-field multi-parameter FLIM and FRAP setup to investigate the fluorescence emission of individual living cyanobacteria.
-
-In Laser Applications in Life Sciences 2010 (pp. 737610-737610). International Society for Optics and Photonics.
+Vitali, M., Reis, M., Friedrich, T., & Eckert, H. J.: A wide-field multi-parameter FLIM and FRAP setup to investigate the fluorescence emission of individual living cyanobacteria.
+<a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/7376/1/A-wide-field-multi-parameter-FLIM-and-FRAP-setup-to/10.1117/12.871520.short?SSO=1">Laser Applications in Life Sciences 2010 (pp. 737610-737610). International Society for Optics and Photonics</a>.
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=%5Csum_j%20%5Calpha_%7Bj%7D%20%5Ctau_%7Bj%7D%20
